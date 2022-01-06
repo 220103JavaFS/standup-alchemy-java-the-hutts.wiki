@@ -2,7 +2,7 @@
 
 # Standup
 
-Jaehyun Lewis
+###Jaehyun Lewis
 >I have learned about SDLC yesterday, but I couldn't quite understand, so I had to go through the document once more time after the class is over. Today it looks like we will be working with the group as a scrum team, so I am pretty excited about it!
 
 ## Michael Ludwig 
