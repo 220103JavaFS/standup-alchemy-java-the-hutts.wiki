@@ -1,4 +1,4 @@
-# 01/04/22
+# 01/04/22 (Tue)
 
 # Standup
 
@@ -20,7 +20,7 @@
 ### Han Gyul Park 
 >
 
-# 01/05/22
+# 01/05/22 (Wed)
 
 # Standup
 
@@ -42,7 +42,29 @@
 ### Han Gyul Park 
 >
 
-# 01/06/22
+# 01/06/22 (Thu)
+
+# Standup
+
+### Jaehyun Lewis
+>
+
+### Michael Ludwig 
+>
+
+### Jeong Kim 
+>
+
+### Xiong Thao 
+>
+
+### Jeremiah Weaver 
+>
+
+### Han Gyul Park 
+>
+
+# 01/07/22 (Fri)
 
 # Standup
 
