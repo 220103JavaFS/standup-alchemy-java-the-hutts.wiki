@@ -2,52 +2,47 @@
 
 # Standup
 
-## Jaehyun Lewis - I have learned about SDLC yesterday, but I couldn't quite understand, so I had to go through the document once more time after the class is over. Today it looks like we will be working with the group as a scrum team, so I am pretty excited about it!
+## Jaehyun Lewis
+I have learned about SDLC yesterday, but I couldn't quite understand, so I had to go through the document once more time after the class is over. Today it looks like we will be working with the group as a scrum team, so I am pretty excited about it!
 
-Michael Ludwig -
+## Michael Ludwig 
 
-Jeong Kim -
+## Jeong Kim 
 
-Xiong Thao -
+## Xiong Thao 
 
-Jeremiah Weaver -
+## Jeremiah Weaver 
 
-Han Gyul Park -
-
-# Blockers
+## Han Gyul Park 
 
 # 01/05/22
 
 # Standup
 
-Jaehyun Lewis -
+## Jaehyun Lewis
 
-Michael Ludwig -
+## Michael Ludwig 
 
-Jeong Kim -
+## Jeong Kim 
 
-Xiong Thao -
+## Xiong Thao 
 
-Jeremiah Weaver -
+## Jeremiah Weaver 
 
-Han Gyul Park -
-
-# Blockers
+## Han Gyul Park 
 
 # 01/06/22
 
 # Standup
 
-Jaehyun Lewis -
+## Jaehyun Lewis
 
-Michael Ludwig -
+## Michael Ludwig 
 
-Jeong Kim -
+## Jeong Kim 
 
-Xiong Thao -
+## Xiong Thao 
 
-Jeremiah Weaver -
+## Jeremiah Weaver 
 
-Han Gyul Park -
-
-# Blockers
+## Han Gyul Park 
