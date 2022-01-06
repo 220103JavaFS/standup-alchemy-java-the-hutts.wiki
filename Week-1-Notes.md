@@ -25,7 +25,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, we started learning basic Java, and git. Also, we did the group work to make a repo and add their own name to it. I thought it was going to be easy work, but it actually took so much time to finish it. Today, probably we are going to learn more about basic Java.
 
 ### Michael Ludwig 
 >
@@ -47,7 +47,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, We learned more of basic Java, and we all got assigned for the first project. The first project looks pretty hard especially we have only covered the basic Java, but I am pretty sure that we will be figuring it out by end of next week. Today, We are going to continuously learn basic Java, and after class, I will be planing to design the first project, like a kanban board, and pseudocode, etc...
 
 ### Michael Ludwig 
 >
