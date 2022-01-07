@@ -9,7 +9,7 @@
 >Today in class we covered the Software development life cycle, each step of the cycle, and its methodologies or approaches such as Agile and Waterfall. We also found out our first project would be introduced soon!
 
 ### Jeong Kim 
->
+>Yesterday, I learned about SDLC, such as Waterfall, Agile(Scrum, Kanban, Scrumban) methodologies. Now I know some pros and cons for each methodology. And today, I am about to meet my Scrum team.
 
 ### Xiong Thao 
 >
@@ -31,7 +31,7 @@
 > Today we had an orientation with the quality control group and they seem very intense. It will be interesting to test the knowledge gained during the time in the course. We also met the team we will be working with and worked with git and Java core. We also learned about our project, sheesh.
 
 ### Jeong Kim 
->
+>Yesterday, we covered some of the basics of Java and git. We were supposed to put our name on the file on repository which was little slow but successful since we were not very used to using git. We faced some merging conflicts but however we did it. Today, we will be covering more java stuff.
 
 ### Xiong Thao 
 >
@@ -53,7 +53,7 @@
 >Today we covered a lot of ground in Java including polymorphism, strings, static methods, and exceptions. We touched a little more on the project and met with our scrum teams. Very productive day overall.
 
 ### Jeong Kim 
->
+>Yesterday we covered on some basics of Java such as variables, inheritance and casting. We also received the first project descriptions. I was not really sure if we could cover everything required for the project until the deadline, but somehow we will get there. Today, we will be focusing on more Java.
 
 ### Xiong Thao 
 >
@@ -75,7 +75,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, we covered a lot of stuff on Java. I played around with String after the meeting and reviewed some notes on Throwables. Today, I think we will be finishing up basics of Java such as Exception handling.
 
 ### Xiong Thao 
 >
