@@ -69,7 +69,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, We almost finished up with the basic Java lecture. After that, I set up the kanban board. Today, I feel like we will be finishing up the basic Java lecture by today. 
 
 ### Michael Ludwig 
 >
