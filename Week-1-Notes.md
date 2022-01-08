@@ -62,7 +62,7 @@
 >
 
 ### Han Gyul Park 
-> Yesterday was pretty interesting given the first individual project. Project seemed to be requiring a lot of researching and testing in order to create a working code. I haven't yet figured out the application I want to create. So that will be my homework for the day, and maybe start on pseudocode. Today's lecture will probably clear some of my concerns regarding the project.
+> Yesterday was pretty interesting given the first individual project. Project seemed to be requiring a lot of researching and testing in order to create a working code. I haven't yet decided on what kind of application I want to create. So that will be my homework for the day, and maybe start on pseudocode. Today's lecture will probably clear some of my concerns regarding the project.
 
 # 01/07/22 (Fri)
 
