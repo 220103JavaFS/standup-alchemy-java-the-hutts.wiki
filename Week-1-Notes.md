@@ -72,7 +72,7 @@
 > Yesterday, We almost finished up with the basic Java lecture. After that, I set up the kanban board. Today, I feel like we will be finishing up the basic Java lecture by today. 
 
 ### Michael Ludwig 
->
+>Today we covered plenty of features in core java and some Gradle, the dependency management framework. We also touched on the 4 pillars of OOP and design patterns. This weekend I plan to work a little bit on the project and study for the first QC.
 
 ### Jeong Kim 
 >Yesterday, we covered a lot of stuff on Java. I played around with String after the meeting and reviewed some notes on Throwables. Today, I think we will be finishing up basics of Java such as Exception handling.
