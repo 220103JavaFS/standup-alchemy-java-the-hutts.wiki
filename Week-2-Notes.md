@@ -6,7 +6,7 @@
 >
 
 ### Michael Ludwig 
->
+>This weekend, I worked a little bit on the project and became more familiar with the technologies being used. JDBC, Gradle, and DBeaver. I also studied for the QC by reviewing the notes material. 
 
 ### Jeong Kim 
 >
