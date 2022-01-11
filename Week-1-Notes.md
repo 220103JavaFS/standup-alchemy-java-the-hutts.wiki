@@ -15,7 +15,7 @@
 >
 
 ### Jeremiah Weaver 
->
+> Yesterday, we learned about the SDLC, and some of the methodologies connected to them such as Waterfall and Agile.  We then went further in depeth on Agile such as Scrum, Kanban, Scrumban, and eXtream Programing.
 
 ### Han Gyul Park 
 > Yesterday, I learned about SDLC which covered two methodologies (Waterfall and Agile) that explain how the application or program is created and deployed for client. Scrum, Kanban, Scrumban, and eXteame were introduced briefly as well. Today I expect to learn some basic Java concepts.
@@ -37,7 +37,8 @@
 >
 
 ### Jeremiah Weaver 
->
+> Yesterday, we got into the basics of Java and started to learn and the git pull, git add ., git commit -m, and git push. We also met together as a group and put git into practice.
+
 
 ### Han Gyul Park 
 > Yesterday, I learned what Java is and what makes Java, such as JDK, JRE, and JVM. Also, each team were given the first group assignment to pick a name for the team, create a repository via Github, and update a file by adding each member's name on their own. We did struggle a bit due to merging process, but we managed to complete it by communicating and helping each other. Today, I will be attending the benefits orientation and continue learning Java in more depth.
@@ -59,7 +60,7 @@
 >
 
 ### Jeremiah Weaver 
->
+> Yesterday we covered on some of the basics of Java like variables, inheritance, casting.  We also received our first project, known as project0.
 
 ### Han Gyul Park 
 > Yesterday was pretty interesting given the first individual project. Project seemed to be requiring a lot of researching and testing in order to create a working code. I haven't yet decided on what kind of application I want to create. So that will be my homework for the day, and maybe start on pseudocode. Today's lecture will probably clear some of my concerns regarding the project.
@@ -81,7 +82,7 @@
 >
 
 ### Jeremiah Weaver 
->
+> Yesterday, we covered more things in Java Overloading/overridding some throwables.
 
 ### Han Gyul Park 
 > Yesterday, so many materials were covered on Java. Overloading/overriding were somewhat easier to understand compared to StringBuilder/Buffer and Exceptions (Throwables). When the lecture was given with examples, I understood most of them, but everything got mixed up as I did extra study after the class. Today, I will organize what I learned yesterday and will learn today. I'm planning on sketching some classes and methods for the project tonight, and try applying overloading and overriding methods over the weekends. Most importantly, I need to study for the upcoming QC and assessment.
