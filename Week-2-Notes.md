@@ -15,7 +15,7 @@
 >
 
 ### Jeremiah Weaver 
->
+> This weekend, I worked some on my project I also went back over the notes to create a cleaned up version of notes. and today we had some time with QC.
 
 ### Han Gyul Park 
 > 
@@ -37,7 +37,7 @@
 >
 
 ### Jeremiah Weaver 
->
+> Today we looked at Threads, we Looked into JSON-JavaScript Object Notation.  Then we took some time to work on our projects and do some one on ones.
 
 ### Han Gyul Park 
 > 
