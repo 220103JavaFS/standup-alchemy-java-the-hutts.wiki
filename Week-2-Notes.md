@@ -28,7 +28,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, we learned about Javalin and had demos on it, and had an assignment to do on creating set implements. Today, we are going to have 1 on 1 with our trainer, Tim, and have a lecture on 3 layered architecture.
 
 ### Jeremiah Weaver 
 > Today we looked at Threads, we Looked into JSON-JavaScript Object Notation.  Then we took some time to work on our projects and do some one on ones.
