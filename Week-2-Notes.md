@@ -25,7 +25,8 @@
 > Yesterday, we have learn about Javalin, and the rest of the basic Java. Today, I will be practice getting used to using postman.
 
 ### Michael Ludwig 
->
+>Yesterday we had one on one meetings to discuss our coding assignment and review QC. My implementation of set was slightly wrong but I felt like I learned how difficult implementing a collection can be. I am looking forward to learning more today about Structured Query Language
+
 
 ### Jeong Kim 
 >Yesterday, we learned about Javalin and had demos on it, and had an assignment to do on creating set implements. Today, we are going to have 1 on 1 with our trainer, Tim, and have a lecture on 3 layered architecture.
@@ -44,8 +45,7 @@
 > Yesterday, I started setting up project 0. installed javalin, PostgreSQL, and logBack. I haven't had any problem with the project yet, but I will keep watching it. Today, I will start writing the code for the Users model, controller, DAO. 
 
 ### Michael Ludwig 
->Yesterday we had one on one meetings to discuss our coding assignment and review QC. My implementation of set was slightly wrong but I felt like I learned how difficult implementing a collection can be. I am looking forward to learning more today about Structured Query Language
-
+>
 
 ### Jeong Kim 
 >
