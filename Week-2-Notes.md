@@ -3,7 +3,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> this weekend, I was studying for week 1 notes to prepare for the QC. Today, I will write the plans down on the kanban board for my project 0.
 
 ### Michael Ludwig 
 >This weekend, I worked a little bit on the project and became more familiar with the technologies being used. JDBC, Gradle, and DBeaver. I also studied for the QC by reviewing the notes material. 
@@ -15,7 +15,7 @@
 >
 
 ### Jeremiah Weaver 
-> This weekend, I worked some on my project I also went back over the notes to create a cleaned up version of notes. and today we had some time with QC.
+> This weekend, I worked some on my project I also went back over the notes to create a cleaned-up version of notes. and today we had some time with QC.
 
 ### Han Gyul Park 
 > 
@@ -25,7 +25,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, we have learn about Javalin, and the rest of the basic Java. Today, I will be practice getting used to using postman.
 
 ### Michael Ludwig 
 >
@@ -47,7 +47,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, I started setting up project 0. installed javalin, PostgreSQL, and logBack. I haven't had any problem with the project yet, but I will keep watching it. Today, I will start writing the code for the Users model, controller, DAO. 
 
 ### Michael Ludwig 
 >
