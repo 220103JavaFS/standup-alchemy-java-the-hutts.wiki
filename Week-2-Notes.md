@@ -9,7 +9,7 @@
 >This weekend, I worked a little bit on the project and became more familiar with the technologies being used. JDBC, Gradle, and DBeaver. I also studied for the QC by reviewing the notes material. 
 
 ### Jeong Kim 
->
+>This weekend I spend time on studying for the last week's lectures to get ready for the QC. Today, we are going to have QC.
 
 ### Jeremiah Weaver 
 > This weekend, I worked some on my project I also went back over the notes to create a cleaned-up version of notes. and today we had some time with QC.
