@@ -11,9 +11,6 @@
 ### Jeong Kim 
 >
 
-### Xiong Thao 
->
-
 ### Jeremiah Weaver 
 > This weekend, I worked some on my project I also went back over the notes to create a cleaned-up version of notes. and today we had some time with QC.
 
@@ -31,9 +28,6 @@
 >
 
 ### Jeong Kim 
->
-
-### Xiong Thao 
 >
 
 ### Jeremiah Weaver 
@@ -55,9 +49,6 @@
 ### Jeong Kim 
 >
 
-### Xiong Thao 
->
-
 ### Jeremiah Weaver 
 >
 
@@ -77,9 +68,6 @@
 ### Jeong Kim 
 >
 
-### Xiong Thao 
->
-
 ### Jeremiah Weaver 
 >
 
@@ -97,9 +85,6 @@
 >
 
 ### Jeong Kim 
->
-
-### Xiong Thao 
 >
 
 ### Jeremiah Weaver 
