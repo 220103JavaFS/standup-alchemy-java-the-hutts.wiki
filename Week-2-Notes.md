@@ -18,7 +18,7 @@
 > This weekend, I worked some on my project I also went back over the notes to create a cleaned-up version of notes. and today we had some time with QC.
 
 ### Han Gyul Park 
-> 
+> This weekend, I went over the lectures and demos for upcoming QC and 1-on-1 interview and wrote some pseudocode that depicts how my codes will look like. Today, I plan to add some more to the pseudocode unless something else comes up.
 
 # 01/11/22 (Tue)
 
