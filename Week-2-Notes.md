@@ -61,7 +61,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+>Yesterday, I have learn about SQL. Also took the first Java Quiz. Today, based on I learned yesterday I will try to be connect Java project 0 to SQL.
 
 ### Michael Ludwig 
 >
