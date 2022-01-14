@@ -45,7 +45,7 @@
 > Yesterday, I started setting up project 0. installed javalin, PostgreSQL, and logBack. I haven't had any problem with the project yet, but I will keep watching it. Today, I will start writing the code for the Users model, controller, DAO. 
 
 ### Michael Ludwig 
->
+>Yesterday I was working on project0 and was able to create the controller class for the project and research how user authentication works. I was also able to complete some of the DAO classes for my project. It has been a really helpful experience for understanding full stack web application with java.
 
 ### Jeong Kim 
 >
@@ -64,7 +64,7 @@
 >Yesterday, I have learn about SQL. Also took the first Java Quiz. Today, based on I learned yesterday I will try to be connect Java project 0 to SQL.
 
 ### Michael Ludwig 
->
+>Yesterday I learned more about SQL and was able to connect my database and create tables for the project0 that I am working on. I also completed my models and controller layer for the project.
 
 ### Jeong Kim 
 >
