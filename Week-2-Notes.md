@@ -80,7 +80,7 @@
 # Standup
 
 ### Jaehyun Lewis
->
+> Yesterday, we continued on SQL. Today, I heard that we will be going to be learning how to connect SQL to Java projects, so after learning that, I will try to connect my project 0 with SQL.
 
 ### Michael Ludwig 
 >
