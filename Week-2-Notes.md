@@ -83,7 +83,7 @@
 > Yesterday, we continued on SQL. Today, I heard that we will be going to be learning how to connect SQL to Java projects, so after learning that, I will try to connect my project 0 with SQL.
 
 ### Michael Ludwig 
->
+>Yesterday I learned more about SQL and worked on different types of joins that I will need for my project0. These joins should be useful moving forward especially if the program becomes more complex. 
 
 ### Jeong Kim 
 >
