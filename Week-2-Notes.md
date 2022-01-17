@@ -73,7 +73,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, I learned a lot about the SQL. SQL sublanguages seemed really straightforward compared to Java, but so many commands and constraint rules to memorize. I couldn't try every single commands I learned, but eventually I will in the future. Today's lecture will be more of SQL in-depth that will allow me to make further progress on the project.
 
 # 01/14/22 (Fri)
 
@@ -92,4 +92,4 @@
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday's lecture was a lot to take in at once. The Normalization, especially, was confusing as the normalization level got higher. However, since normalization is required for the project, I will have to learn to make relationships between tables and somehow apply to my project. This whole connection between database and IDE is too complicated for me to understand. So, I plan to review all the lecture videos this weekend and hopefully build most of the codes.
