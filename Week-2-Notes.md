@@ -35,7 +35,7 @@
 > Today we looked at Threads, we Looked into JSON-JavaScript Object Notation.  Then we took some time to work on our projects and do some one on ones.
 
 ### Han Gyul Park 
-> 
+> Yesterday was the first QC and it was a good experience to be honest. I learned about Javalin, Lambda functions, and how to add dependencies for Gradle during the lecture. Also, class was given an exercise to work on to create an Set class. After the lecture, I went over the questions I couldn't give a clear answer during the QC. Then, I had to work on the exercise we were given because I was not getting it at all. Today, the first 1 on 1 is scheduled and lectures more about Javalin and JSON are expected.
 
 # 01/12/22 (Wed)
 
