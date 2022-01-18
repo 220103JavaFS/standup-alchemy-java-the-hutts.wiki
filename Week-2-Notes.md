@@ -48,7 +48,7 @@
 >Yesterday I was working on project0 and was able to create the controller class for the project and research how user authentication works. I was also able to complete some of the DAO classes for my project. It has been a really helpful experience for understanding full stack web application with java.
 
 ### Jeong Kim 
->
+>Yesterday I set up the dependencies required for my project 0 since we have learned about them. Today we are going to focus on Javalin and SQL. I hope I will get to have chance to start the project 0.
 
 ### Jeremiah Weaver 
 >
@@ -67,7 +67,7 @@
 >Yesterday I learned more about SQL and was able to connect my database and create tables for the project0 that I am working on. I also completed my models and controller layer for the project.
 
 ### Jeong Kim 
->
+>Yesterday we had a lecture on SQL and it gave some idea about database and java. Today we will be focusing more on SQL.
 
 ### Jeremiah Weaver 
 >
@@ -86,7 +86,7 @@
 >Yesterday I learned more about SQL and worked on different types of joins that I will need for my project0. These joins should be useful moving forward especially if the program becomes more complex. 
 
 ### Jeong Kim 
->
+>Yesterday we have learned more about SQL and I had to review the lecture on them since I am not very used to in SQL languages. Today we are actually going to learn how to connect database with Java.
 
 ### Jeremiah Weaver 
 >
