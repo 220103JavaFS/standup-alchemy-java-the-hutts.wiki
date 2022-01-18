@@ -1,71 +1,85 @@
 # Monday
-Jaehyun Lewis-
 
-Michael Ludwig-
+### Jaehyun Lewis
+> 
 
-Jeong Kim-
+### Michael Ludwig 
+>
 
-Xiong Thao-
+### Jeong Kim 
+>
 
-Jeremiah Weaver-
+### Jeremiah Weaver 
+>
 
-Han Gyul Park- 
+### Han Gyul Park 
+>
 
 # Tuesday
 
-Jaehyun Lewis-
+### Jaehyun Lewis
+> 
 
-Michael Ludwig-
+### Michael Ludwig 
+>
 
-Jeong Kim-
+### Jeong Kim 
+>
 
-Xiong Thao-
+### Jeremiah Weaver 
+>
 
-Jeremiah Weaver-
-
-Han Gyul Park- 
+### Han Gyul Park 
+>
 
 
 # Wednesday
 
+### Jaehyun Lewis
+> 
 
-Jaehyun Lewis-
+### Michael Ludwig 
+>
 
-Michael Ludwig-
+### Jeong Kim 
+>
 
-Jeong Kim-
+### Jeremiah Weaver 
+>
 
-Xiong Thao-
-
-Jeremiah Weaver-
-
-Han Gyul Park- 
+### Han Gyul Park 
+>
 
 # Thursday
 
+### Jaehyun Lewis
+> 
 
-Jaehyun Lewis-
+### Michael Ludwig 
+>
 
-Michael Ludwig-
+### Jeong Kim 
+>
 
-Jeong Kim-
+### Jeremiah Weaver 
+>
 
-Xiong Thao-
-
-Jeremiah Weaver-
-
-Han Gyul Park- 
+### Han Gyul Park 
+>
 
 # Friday
 
-Jaehyun Lewis-
+### Jaehyun Lewis
+> 
 
-Michael Ludwig-
+### Michael Ludwig 
+>
 
-Jeong Kim-
+### Jeong Kim 
+>
 
-Xiong Thao-
+### Jeremiah Weaver 
+>
 
-Jeremiah Weaver-
-
-Han Gyul Park- 
+### Han Gyul Park 
+>
