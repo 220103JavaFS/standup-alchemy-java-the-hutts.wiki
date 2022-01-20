@@ -51,7 +51,7 @@
 >Yesterday I set up the dependencies required for my project 0 since we have learned about them. Today we are going to focus on Javalin and SQL. I hope I will get to have chance to start the project 0.
 
 ### Jeremiah Weaver 
->
+> Yesterday we learned a little about JSON and with one on ones that gave us time to focus on our project0.  Today we should get started on learning about SQL 
 
 ### Han Gyul Park 
 > I worked on the Set class exercise pretty much all night because I had hard time figuring out how each Set methods are supposed to be setup. I didn't want it to just work, but I wanted to understand fully how and why certain codes work in such way. For lecture, we only had few hours to learn more about Javalin and JSON due to the 1-on-1 meetings. Today, I am going to setup Javalin connectivity on my project and hopefully write some classes for multi-tier users.
@@ -70,7 +70,7 @@
 >Yesterday we had a lecture on SQL and it gave some idea about database and java. Today we will be focusing more on SQL.
 
 ### Jeremiah Weaver 
->
+>Today we went even further in depth on SQL writing Joins, Subqueries, Set Operations, Scalar and Aggregate Functions as well as learning about Cardnality and Normalization.  We also looked at those in Demos to better understand what they look like syntaxically. 
 
 ### Han Gyul Park 
 > Yesterday, I learned a lot about the SQL. SQL sublanguages seemed really straightforward compared to Java, but so many commands and constraint rules to memorize. I couldn't try every single commands I learned, but eventually I will in the future. Today's lecture will be more of SQL in-depth that will allow me to make further progress on the project.
@@ -89,7 +89,7 @@
 >Yesterday we have learned more about SQL and I had to review the lecture on them since I am not very used to in SQL languages. Today we are actually going to learn how to connect database with Java.
 
 ### Jeremiah Weaver 
->
+>Today, we learned what a lot we learned more about SQL.  We also learned alot about how DataBases and Java and HTTP all work together to send and receive requests from users and the database.
 
 ### Han Gyul Park 
 > Yesterday's lecture was a lot to take in at once. The Normalization, especially, was confusing as the normalization level got higher. However, since normalization is required for the project, I will have to learn to make relationships between tables and somehow apply to my project. This whole connection between database and IDE is too complicated for me to understand. So, I plan to review all the lecture videos this weekend and hopefully build most of the codes.
