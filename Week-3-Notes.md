@@ -74,5 +74,17 @@
 
 # Sprint Review: 
 
+### Jaehyun Lewis
+>
 
-### Michael Ludwig - If I go back and do the project again,  I would like to consolidate the user and customer tables and break my transactions table into separate transactions. If I learned anything from the project its that database design is EXTREMELY important for the overall operation of the program and the ease of code implementation. I would also have liked to have more time to work on the project. 
+### Jeong Kim 
+>
+
+### Jeremiah Weaver 
+>
+
+### Han Gyul Park 
+>
+
+### Michael Ludwig
+>If I go back and do the project again,  I would like to consolidate the user and customer tables and break my transactions table into separate transactions. If I learned anything from the project its that database design is EXTREMELY important for the overall operation of the program and the ease of code implementation. I would also have liked to have more time to work on the project. 
