@@ -43,7 +43,7 @@
 > Yesterday, I created controller and finished all the project work. Today, we had presentation. It was very helpful to see other people's project, and understand what I have missed.
 
 ### Michael Ludwig 
->>Yesterday I implemented the final touches on my project and stayed up very late trying to help out my team member. The basic functionality of the application is mostly completed and I am ready to get the presentation over with and move on.
+>>Yesterday I implemented the final touches on my project and stayed up very late trying to help out my team member. The basic functionality of the application is mostly completed and the presentation went smoothly.
 
 ### Jeong Kim 
 >
@@ -70,3 +70,9 @@
 
 ### Han Gyul Park 
 >
+
+
+# Sprint Review: 
+
+
+### Michael Ludwig - If I go back and do the project again,  I would like to consolidate the user and customer tables and break my transactions table into separate transactions. If I learned anything from the project its that database design is EXTREMELY important for the overall operation of the program and the ease of code implementation. I would also have liked to have more time to work on the project. 
