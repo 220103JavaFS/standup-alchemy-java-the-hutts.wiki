@@ -23,7 +23,7 @@
 # Wednesday
 
 ### Jaehyun Lewis
-> 
+> yesterday, I added all the service classes and changed DB for a bit to make my project looks more clear. Today, I will try to finish up the project by tonight, and get ready for the presentation.
 
 ### Michael Ludwig 
 >
@@ -40,7 +40,7 @@
 # Thursday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, I created controller and finished all the project work. Today, we had presentation. It was very helpful to see other people's project, and understand what I have missed.
 
 ### Michael Ludwig 
 >
