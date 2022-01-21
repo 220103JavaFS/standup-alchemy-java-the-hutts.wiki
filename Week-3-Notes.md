@@ -14,7 +14,7 @@
 >last weekend, I have reviewed some of the lecture on SQL and how to connect javalin to the database and worked on my project. I played around with my 3 layers to get better understanding of them. I have set up the required dependencies also. Today I am going to complete may DAO layer and Service layer implemented.
 
 ### Jeremiah Weaver 
->
+> Over the weekend I put in some work to my project I began to work on the data base I did need to change my project a little kind of a soft reset.  I learned a lot about what makes a data base.
 
 ### Han Gyul Park 
 >
@@ -32,7 +32,7 @@
 >Yesterday we had a lecture on HTML and CSS. I almost have no experience with them, but they seemed much less complex than the back end. I am going to touch up my controllers for each of my user types and hopefully I will be able to get 3 multi-tier access done.
 
 ### Jeremiah Weaver 
->
+>Yesterday we learned about HTML and CSS and what those look it together things like color and how padding works after the lecture I worked more on my project trying to have all three layers for all of my tables.  I had to add more tables as well.
 
 ### Han Gyul Park 
 >
@@ -49,7 +49,7 @@
 >Yesterday , I have been working all night on the project. I had issues with my database set up and took a lot of time on debugging. I wasn't able to implement my multi-tier user access , encryption, and transaction methods due to time constraints. And presentation was very educational by watching other people's work.
 
 ### Jeremiah Weaver 
->
+>Yesterday, we started to learn about JS and how that works with HTML and CSS on the front end.  Then I worked more on my project trying to present as good of a project as I felt like I am capable of. 
 
 ### Han Gyul Park 
 >
@@ -81,7 +81,7 @@
 >I had struggled with my database set up. And I realized how important it is to set up database correctly to make my design more efficient and clean. I had to go back and forth to edit my database many times and it lead me to time constraints. I would take more time on designing database and 3 layer architecture if I were to do another project. 
 
 ### Jeremiah Weaver 
->
+>My original idea was a to make a Trading Card Game and to have it run in my presentation.  However, when I got started on building my database it became clear that my DB was not going to read the 3rd normal from.  Nor was it going to allow me to have foreign keys.  That meant I needed to soft restart.  I left the original three levels in my code, and I added the new better stronger tables which gave be a better idea of what I really wanted in my code.  Then the night before presenting I was checking Postman and I did not think it was working.  I changed something small in the morning ran a test and found that it was actually doing what I asked for I just was not getting the results I wanted.  Later in class after presenting I realized that I had the Loggin controller built but no usernames and passwords in a database to check so since I was not logged in I was unable to view my table.
 
 ### Han Gyul Park 
 >
