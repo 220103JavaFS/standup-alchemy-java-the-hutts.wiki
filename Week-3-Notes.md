@@ -75,7 +75,7 @@
 # Sprint Review: 
 
 ### Jaehyun Lewis
->
+> It was very challenging to me. This project was the very first project that cover all the backends in this short amount of time. The Database setup is my biggest struggle. Even though I planned it before the project started, I still had to change the database 4 times during working time. Also, I was running out of time, and couldn't do much of the validation code, but I'm glad that I made the whole program work in this short time.
 
 ### Jeong Kim 
 >I had struggled with my database set up. And I realized how important it is to set up database correctly to make my design more efficient and clean. I had to go back and forth to edit my database many times and it lead me to time constraints. I would take more time on designing database and 3 layer architecture if I were to do another project. 
