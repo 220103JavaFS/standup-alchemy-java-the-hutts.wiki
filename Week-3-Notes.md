@@ -17,7 +17,7 @@
 > Over the weekend I put in some work to my project I began to work on the data base I did need to change my project a little kind of a soft reset.  I learned a lot about what makes a data base.
 
 ### Han Gyul Park 
->
+> I spent most of the weekend working on the database and DAO implementation. I had to redo the work couple times as I realized that more information and variables were required to create relationships between tables. My plan for today is to at least finish the database completely so I can focus on debugging for the rest of the days till the presentation.
 
 
 # Wednesday
@@ -35,7 +35,7 @@
 >Yesterday we learned about HTML and CSS and what those look it together things like color and how padding works after the lecture I worked more on my project trying to have all three layers for all of my tables.  I had to add more tables as well.
 
 ### Han Gyul Park 
->
+> Yesterday, I pretty much finished the database. I'm still unsure if my work is done properly or not, but I decided to move on to implementing DAO and create connections for service layer and controller layers. If I did built my codes correctly, I will get the right results by tonight.
 
 # Thursday
 
@@ -52,7 +52,7 @@
 >Yesterday, we started to learn about JS and how that works with HTML and CSS on the front end.  Then I worked more on my project trying to present as good of a project as I felt like I am capable of. 
 
 ### Han Gyul Park 
->
+> I stayed pretty much all night yesterday trying to finish the project. I had couple functionalities working properly, but for some, I couldn't figure out how to fix the issue(s). Compare to how much time I put into this project, I feel like I haven't achieved anything. Things got mixed up in my head so badly I don't even remember what I wrote for the last 1-2 hours. Today, once the presentation is done, I just wish to sleep enough tonight, refill myself and move on to the next project.
 
 # Friday
 
