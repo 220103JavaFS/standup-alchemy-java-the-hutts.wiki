@@ -17,8 +17,6 @@
 
 # TUESDAY
 
-# Standup
-
 ### Jaehyun Lewis
 > 
 ### Michael Ludwig 
@@ -32,7 +30,7 @@
 
 ### Han Gyul Park 
 >
-# WEDNSEDAY
+# WEDNESDAY
 
 ### Jaehyun Lewis
 > 
