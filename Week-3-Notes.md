@@ -57,7 +57,7 @@
 # Friday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, we have finished our project 0, and presented it to the batch group. Also, we learned about Javascript to get ready for project 1 which is a frontend project. Today, we will continuously learn more about Javascript, and I'll get ready for project 1.
 
 ### Michael Ludwig 
 >
