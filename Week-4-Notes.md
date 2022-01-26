@@ -21,7 +21,7 @@
 > 
 
 ### Michael Ludwig 
->
+>I started writing the DAO implementation and some testing implementation for the P1. Interviewed with Tim yesterday and it went well so I am glad that meetings are done with for the week.  
 
 
 ### Jeong Kim 
