@@ -36,7 +36,7 @@
 # WEDNESDAY
 
 ### Jaehyun Lewis
-> Pair-programming partner(s): Ethan
+> Pair-programming partner(s): Ethan <br/>
 > Time spent as navigator: 2hours
 > Time spent as a pilot: 2hours
 > What did you work on: made frontend file, build a database, Java connection, basic Controller
