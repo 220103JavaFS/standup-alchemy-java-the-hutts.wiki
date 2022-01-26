@@ -7,7 +7,7 @@
 >Last weekend I tried to review as much material as I could and start brainstorming the project. I reviewed javascript and SQL to prepare for the QC this week.
 
 ### Jeong Kim 
->
+>I studied for the QC over the weekend. I had to catch up with HTML,CSS and Javascript. And I also practiced setting up the database for pj1. Today we are going to have QC, so hopefully I will be able to get the answers right.
 
 ### Jeremiah Weaver 
 > 
@@ -25,7 +25,7 @@
 
 
 ### Jeong Kim 
->
+>Yesterday, we had qc and I was exhausted after, so did not do much after the meeting. Today we are going to have 1 on 1 with Tim and continue working on the project. It's going to be my first time working as a pilot/navigator, so I am pretty excited.
 
 ### Jeremiah Weaver 
 > 
@@ -49,7 +49,14 @@
 >
 
 ### Jeong Kim 
->
+>Pair-programming partner(s): Jeremiah
+Time spent as navigator: 2.5 hours
+Time spent as pilot: 2.5 hours
+What did you work on: We worked on building models and DAOs for the database. And also tried to run some testings on DAO methods.
+What did you learn as a navigator: It was harder than I thought to tell what to write than actually writing the code.
+What did you learn as a pilot: It is easier to catch mistakes than when I work alone. I think navigator takes more responsibilities than pilot.
+Do you believe that this session was useful for your project? Why or why not:
+I think this session was very useful for working as a pair. Especially when implementing testings on some of our methods. It made much more easier for us to understand each other's code
 
 ### Jeremiah Weaver 
 > 
