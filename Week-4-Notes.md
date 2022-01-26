@@ -36,13 +36,13 @@
 # WEDNESDAY
 
 ### Jaehyun Lewis
-> Pair-programming partner(s): Ethan</br>
-Time spent as navigator: 2hours</br>
-Time spent as a pilot: 2hours</br>
-What did you work on: made frontend file, build a database, Java connection, basic Controller</br>
-What did you learn as a navigator: I learned that the code can be totally different when there are two people trying to type some code in.</br>
-What did you learn as a pilot: I liked it because there is always someone that can research for me when I'm a pilot so that I can focus more on writing code.</br>
-Do you believe that this session was useful for your project? Why or why not: this session was useful, it can build the code more clear, and we will not have any problem with understanding the code once we get back in.</br>
+> Pair-programming partner(s): Ethan
+>Time spent as navigator: 2hours
+>Time spent as a pilot: 2hours
+>What did you work on: made frontend file, build a database, Java connection, basic Controller
+>What did you learn as a navigator: I learned that the code can be totally different when there are two people trying to type some code in.
+>What did you learn as a pilot: I liked it because there is always someone that can research for me when I'm a pilot so that I can focus more on writing code.
+>Do you believe that this session was useful for your project? Why or why not: this session was useful, it can build the code more clear, and we will not have any problem with understanding the code once we get back in.
 
 ### Michael Ludwig 
 >
