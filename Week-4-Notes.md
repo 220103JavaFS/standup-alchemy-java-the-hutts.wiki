@@ -13,7 +13,7 @@
 > 
 
 ### Han Gyul Park 
-> 
+> I spent most of the weekend going over the project and studying for the QC. I couldn't focus on lecture after the project0, so I had a lot to catch up. Today, the 2nd QC will take place and learn about unit testing which is required for the project1.
 
 # TUESDAY
 
