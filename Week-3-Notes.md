@@ -69,7 +69,7 @@
 >
 
 ### Han Gyul Park 
->
+> Yesterday we learned about DOM and EventListener mostly. The syntax looked similar to Java, but somewhat different and shortened version of Java syntax. Today, we will learn more about JavaScript and probably done with JS lecture.
 
 
 # Sprint Review: 
