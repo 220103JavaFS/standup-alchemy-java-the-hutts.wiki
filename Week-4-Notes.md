@@ -46,7 +46,12 @@
 > Do you believe that this session was useful for your project? Why or why not: this session was useful, it can build the code more clear, and we will not have any problem with understanding the code once we get back in. <br/>
 
 ### Michael Ludwig 
->
+>Time spent as navigator: 2.5 hours
+Time spent as pilot: 2.5 hours
+What did you work on: We worked on unit testing mainly and coming up with test cases for basic functionality of the program. 
+What did you learn as a navigator: Navigating the code process is much harder than I thought. I would try to come up with test cases but they all seemed fairly simple.
+What did you learn as pilot: Being the pilot was the most enjoyable part as I like to write code more than come up with the ideas on what to actually test.
+Do you believe that this session was useful for your project? Why or why not: I believe it was more useful for learning how to work together and implement paired programming than it was for the overall success of the project.
 
 ### Jeong Kim 
 >Pair-programming partner(s): Jeremiah
