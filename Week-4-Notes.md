@@ -92,7 +92,7 @@ I think this session was very useful for working as a pair. Especially when impl
 >
 
 ### Michael Ludwig 
->
+>Since User and Reimbursement DAO have been implemented I was able to work on UserLogin Service yesterday and get that fully implemented with some basic testing functionality. In class we covered Docker container service and Jenkins which is a CI/CD service. 
 
 ### Jeong Kim 
 >
