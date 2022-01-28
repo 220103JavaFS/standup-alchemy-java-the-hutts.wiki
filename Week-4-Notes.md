@@ -75,7 +75,7 @@ I think this session was very useful for working as a pair. Especially when impl
 >
 
 ### Michael Ludwig 
->
+>Yesterday I met with my team and got a little more done with the implementation of the project. I was able to complete unit testing on the reimbursement DAO and write the basic structure of the tests for UserDAO. 
 
 ### Jeong Kim 
 >
