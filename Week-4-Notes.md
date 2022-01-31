@@ -18,7 +18,7 @@
 # TUESDAY
 
 ### Jaehyun Lewis
-> 
+> we have started build for project 1. got the database done. Today we will start work on the backends.
 
 ### Michael Ludwig 
 >I started writing the DAO implementation and some testing implementation for the P1. Interviewed with Tim yesterday and it went well so I am glad that meetings are done with for the week.  
@@ -72,7 +72,7 @@ I think this session was very useful for working as a pair. Especially when impl
 # THURSDAY
 
 ### Jaehyun Lewis
->
+>yesterday, we have had break day, and focused on researching for project 1. based on the research, we will try to set up the basic Java structure for project 1. 
 
 ### Michael Ludwig 
 >Yesterday I met with my team and got a little more done with the implementation of the project. I was able to complete unit testing on the reimbursement DAO and write the basic structure of the tests for UserDAO. 
@@ -89,7 +89,7 @@ I think this session was very useful for working as a pair. Especially when impl
 # FRIDAY
 
 ### Jaehyun Lewis
->
+>yesterday, we have finished setting up the Java structure for pj1, today and during weekends, we will try to finish the whole backends, and getting ready for frontend.
 
 ### Michael Ludwig 
 >Since User and Reimbursement DAO have been implemented I was able to work on UserLogin Service yesterday and get that fully implemented with some basic testing functionality. In class we covered Docker container service and Jenkins which is a CI/CD service. 
