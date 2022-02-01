@@ -1,4 +1,20 @@
-# 01/04/22 (Tue)
+# MONDAY
+### Jaehyun Lewis
+> 
+
+### Michael Ludwig 
+> 
+
+### Jeong Kim 
+> 
+
+### Jeremiah Weaver 
+> 
+
+### Han Gyul Park 
+> 
+
+# TUESDAY
 
 ### Jaehyun Lewis
 > 
@@ -15,7 +31,7 @@
 ### Han Gyul Park 
 > 
 
-# 01/05/22 (Wed)
+# WEDESNDAY
 
 ### Jaehyun Lewis
 > 
@@ -33,7 +49,7 @@
 ### Han Gyul Park 
 > 
 
-# 01/06/22 (Thu)
+# THURSDAY
 
 ### Jaehyun Lewis
 > 
@@ -50,7 +66,7 @@
 ### Han Gyul Park 
 > 
 
-# 01/07/22 (Fri)
+# FRIDAY
 
 ### Jaehyun Lewis
 > 
