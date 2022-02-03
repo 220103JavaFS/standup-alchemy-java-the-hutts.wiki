@@ -78,7 +78,7 @@ I think this session was very useful for working as a pair. Especially when impl
 >Yesterday I met with my team and got a little more done with the implementation of the project. I was able to complete unit testing on the reimbursement DAO and write the basic structure of the tests for UserDAO. 
 
 ### Jeong Kim 
->
+>Yesterday Jeremiah and I planned on our architecture of layers. We are planning to work on DAOs today. We should be able to implement some DAOs.
 
 ### Jeremiah Weaver 
 >
@@ -95,7 +95,7 @@ I think this session was very useful for working as a pair. Especially when impl
 >Since User and Reimbursement DAO have been implemented I was able to work on UserLogin Service yesterday and get that fully implemented with some basic testing functionality. In class we covered Docker container service and Jenkins which is a CI/CD service. 
 
 ### Jeong Kim 
->
+>Yesterday we were not able to implement all the DAOs so we will be continuing working on building DAOs and hopefully we will be to get our validation done on the weekend.
 
 ### Jeremiah Weaver 
 >
