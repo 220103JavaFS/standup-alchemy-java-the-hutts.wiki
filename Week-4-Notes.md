@@ -31,7 +31,7 @@
 > 
 
 ### Han Gyul Park 
->
+>Yesterday, the QC gave us the first hackerrank coding assessment. It was unexpected and the first time trying hackerrank, so it was a bit frustrating, but overall it was a good experience. Hackerrank seem to have good practice coding assessments, so I would be trying them on my free times outside of lecture. Jae and I started creating the base structure of Database. We plan to create some basic model classes tonight.
 
 # WEDNESDAY
 
