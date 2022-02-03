@@ -67,7 +67,14 @@ I think this session was very useful for working as a pair. Especially when impl
 > 
 
 ### Han Gyul Park 
-> 
+> Pair-programming partner(s): Jae
+Time spent as navigator: 2hours
+Time spent as a pilot: 2hours
+What did you work on: basic model classes and Employee and Manager DAO/DAOImpl classes
+What did you learn as a navigator: watching other programmer writing code is actually helpful finding where I'm weak and how to improve my skills.
+What did you learn as a pilot: navigator's support really speeds up most of the coding process since minor typos that can cause conflict can be picked up as writing the code.
+Do you believe that this session was useful for your project? Why or why not: I believe pair-programming is not just useful, but really important for the whole process. Each other is basically being an open-source resources, so it will help improving coding skill for both navigator and pilot.
+
 
 # THURSDAY
 
@@ -84,7 +91,7 @@ I think this session was very useful for working as a pair. Especially when impl
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, I created some service layer classes while Jae added functions to a DAO. Then, we decided to make plans before proceeding further. Today, I'm going to attempt to build one of the DAOImpl class on my own.
 
 # FRIDAY
 
@@ -101,4 +108,4 @@ I think this session was very useful for working as a pair. Especially when impl
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, I started adding a function to EmployeeDAOImpl, but then I realized I'm still weak on SQL, such as making a sql statement or retrieving data from SQL and implementing to Java. For this weekend, Jae and I plan to spend at least 6 hours a day to finish backend coding so we can test it on Postman. Also, my personal plan is to review the codes that will be written by Jae.
