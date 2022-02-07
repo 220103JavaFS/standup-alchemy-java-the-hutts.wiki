@@ -72,7 +72,7 @@
 > 
 
 ### Michael Ludwig 
->Yesterday I prepared for the presentation and put some final touches on the application.
+>
 
 ### Jeong Kim 
 >
