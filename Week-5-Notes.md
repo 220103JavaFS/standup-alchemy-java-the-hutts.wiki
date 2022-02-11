@@ -75,7 +75,7 @@
 >Yesterday I prepared for the presentation and put some final touches on the application.
 
 ### Jeong Kim 
->
+>Yesterday I finished with my project with last touch on the frontend and prepared for the presentation. I hope that our presentation goes well today.
 
 ### Jeremiah Weaver 
 >
