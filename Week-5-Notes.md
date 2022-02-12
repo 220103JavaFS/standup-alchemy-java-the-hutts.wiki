@@ -12,7 +12,7 @@
 > 
 
 ### Han Gyul Park 
-> 
+> Jae and I finished a lot of work over the weekend. Almost all of the backend were completed and tested. Once we build frontend, we might have to debug and refactor some codes in backend again, but, for now, frontend is what's left to do. I will probably build base structures of the frontend with Jae's help.
 
 # TUESDAY
 
@@ -29,7 +29,7 @@
 > 
 
 ### Han Gyul Park 
-> 
+> Yesterday I didn't do much work. I just watched Jae building login/logout functions for the frontend. I plan to review the lectures and work on some HTMLs.
 
 # WEDESNDAY
 
@@ -47,7 +47,7 @@
 
 
 ### Han Gyul Park 
-> 
+> I created some base structures for frontend yesterday. Jae corrected me on some codes that I was writing wrong, but other than that we are making progresses in frontend. Today after the lecture, I will add core functions to the employee pages.
 
 # THURSDAY
 
@@ -64,7 +64,7 @@
 > 
 
 ### Han Gyul Park 
-> 
+> Jae and I actually managed to finish more work than we expected. Employee page is completely done and tested. Once we finish manager page tonight, we will be done with project.
 
 # FRIDAY
 
@@ -81,4 +81,4 @@
 >
 
 ### Han Gyul Park 
-> 
+> Manager page was created and finished yesterday. Since we already had base structure for HTML, all we had to add was the functions which didn't take us a lot of time. Today, we will do our presentation and it will be all over. For this weekend, I will be taking enough sleep to recharge myself and study for the upcoming QC.
