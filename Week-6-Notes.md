@@ -13,7 +13,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Angular is indeed a huge topic to cover in few days. I spent almost all of my weekend to review the lecture recordings and notes. I still have few more topics to review, but I should be ready by the time QC starts. Last Friday, we were given our next project, which is scrum team project. We will probably have meeting after the lecture to decide how to proceed with the project.
 
 # Tuesday
 
@@ -30,7 +30,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> We didn't have lecture yesterday due to QC and mock interview that took all day to finish. After the lecture, scrum team met up to talk about how to begin with the project. We talked little bit about the design of our frontend. Today, we will be learning about Spring. I getting concerned because I am still having some trouble with Angular, yet we are learning new stuff for this week.
 
 # Wednesday
 
@@ -47,7 +47,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> I couldn't make any progress on the project yesterday. We kind of skipped visualizing our frontend plans, and that got me confused. With Jae and Jeong, we visualized some concepts we had so far to prioritize what needs to be done first. After sharing the updated information with scrum team, we are now on the same page and will start make some progress. Tonight, I plan to create profile html.
 
 # Thursday
 
@@ -64,7 +64,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Profile html and ts file have been created and modified over the night. They will probably be refactored as I implement some functions to them. Today, functions for the button and data sending/retrieving will be implemented.
 
 # FRIDAY
 
@@ -81,4 +81,4 @@
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, I refactored profile component to include two way binding to allow input value to be stay displayed on the input box once submitted. I will start putting functions to the profile .ts tonight, which I couldn't do yesterday. For this weekend, I plan to finish my part of project.
