@@ -1,7 +1,7 @@
 # Monday
 
 ### Jaehyun Lewis
-> 
+> during the weekend, I have start the frontend project, and do the navigator for our team, and studying for the qc and 1 on 1. Today, I will keep study for the qc and 1 on 1.
 
 ### Michael Ludwig 
 > Over the weekend I studied my notes on Angular and watched some explanation videos and thought of more ideas for project2.
@@ -18,7 +18,7 @@
 # Tuesday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, We had to keep working on project 2, profiles, and calendar components. Today, we will start learning about spring, which is for the backend for our project 2.
 
 ### Michael Ludwig 
 >
@@ -35,7 +35,7 @@
 # Wednesday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, we have learned about the tip of spring, I haven't quite understood the concept yet, but I know I will understand better as more stuff to learn about.
 
 ### Michael Ludwig 
 >
@@ -52,7 +52,7 @@
 # Thursday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, We have learned about spring boot and spring MVC. It's getting used to as time goes. One thing that I figure is spring is kind of similar to asp .net core MVC. Which I already knew about. Today, I will focus on the lecture and start using it on our project2 for backends starting by Friday.
 
 ### Michael Ludwig 
 >
@@ -69,7 +69,7 @@
 # FRIDAY
 
 ### Jaehyun Lewis
-> 
+> yesterday, we learned about Spring Data JPA, and that actually helped me a lot to understand how to write the code down with Spring. Today, I will start writing the code down for backends.
 
 ### Michael Ludwig 
 >
