@@ -21,7 +21,7 @@
 > Yesterday, We had to keep working on project 2, profiles, and calendar components. Today, we will start learning about spring, which is for the backend for our project 2.
 
 ### Michael Ludwig 
->
+>Yesterday our team had a meeting after training on the database setup for our project but we will wait until spring lecture to implement it.
 
 ### Jeong Kim 
 >Yesterday, my team talked about the basic structure of database on project 2. And today we are going to start having lectures on Spring framework. 
@@ -38,7 +38,7 @@
 > Yesterday, we have learned about the tip of spring, I haven't quite understood the concept yet, but I know I will understand better as more stuff to learn about.
 
 ### Michael Ludwig 
->
+>Yesterday I learned the spring framework would have made earlier projects much easier!
 
 ### Jeong Kim 
 >Yesterday, I learned about Spring frame work. It was pretty interesting how to wire each layers with just annotations. After the lecture, our team had a meeting and decided on which component we are going to work on for our frontend. Today, I will be focusing on learning more on Spring framework.
@@ -55,7 +55,7 @@
 > Yesterday, We have learned about spring boot and spring MVC. It's getting used to as time goes. One thing that I figure is spring is kind of similar to asp .net core MVC. Which I already knew about. Today, I will focus on the lecture and start using it on our project2 for backends starting by Friday.
 
 ### Michael Ludwig 
->
+>Yesterday I worked on the event cards section of our project. Getting used to angular is difficult but it will be worth it for building powerful and modularized front ends.
 
 ### Jeong Kim 
 >Yesterday, I worked on creating calendar component for our project, and found fullcalendar library that could be very useful for our project. Today I will be working on adding some interactions in calendar component.
@@ -72,7 +72,7 @@
 > yesterday, we learned about Spring Data JPA, and that actually helped me a lot to understand how to write the code down with Spring. Today, I will start writing the code down for backends.
 
 ### Michael Ludwig 
->
+>Spring hibernate is really powerful and abstracts all of the SQL interactions we've had in previous projects. I have made good progress on the event functionality so far. 
 
 ### Jeong Kim 
 >Yesterday, we learned about Spring Data JPA and it is a very useful tool for us to build our database within our Java project. We also had our assignment on how to connect our backend to the frontend, our Scrum team worked on it together but could not finish it. Today, we will be finishing up the assignment on Poke Api and also continue working on the project.
