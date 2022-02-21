@@ -7,7 +7,7 @@
 > 
 
 ### Jeong Kim 
-> 
+> I have been researching on the Calendar api for our project and studying for qc over the weekend. Today I am going to work on the Register and Login component for the project.
 
 ### Jeremiah Weaver 
 >
@@ -24,7 +24,7 @@
 >
 
 ### Jeong Kim 
-> 
+> Yesterday, I started working on the Register and Login component of our project. I also learned about data life cycle. Today, I will be continuing work on implementing form controls for the register component.
 
 ### Jeremiah Weaver 
 >
