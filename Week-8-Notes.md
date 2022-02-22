@@ -87,3 +87,16 @@
 
 ### Michael Ludwig
 >P2 was fairly demoralizing. I started working on Events functionality right after we developed our database schema. However, due to basic functionality needs elsewhere in the project, I ended up switching between multiple features such as database implementation, user Authentication and user registration. User authentication did not get implemented at all but I would really have liked more time to work on that along with generating user suggestions. User authentication could have been implemented with some way to store the initial JSESSIONID token in our database after user login, but by the time we figured this out it was too late to actually implement.
+
+### Jaehyun Lewis
+>
+
+### Jeong Kim 
+>Project 2 was a lot more challenging than the previous projects for me since it was my first time building a full-stack application. I had to apply everything what I've learned throughout the training and it required a lot more of researching to make our application feasible. When our team made a decision on what we are going to build, we did not realize how difficult to make our application display the database in the Calendar view, which we had spent a lot of time to figure out, but we never finished.  Communication was another issue. At the early development of front-end and back-end, we had to go back and talk to teammates and match the structure of our application since we had worked on different components. If I had more time to work on the project, I would work on applying form control to the register component, and Calendar API for our calendar view. 
+
+### Jeremiah Weaver 
+>
+
+### Han Gyul Park 
+>
+
