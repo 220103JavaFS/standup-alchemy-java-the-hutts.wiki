@@ -13,7 +13,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Over the weekend, whole team members got together to work on the project. We got some functions working fully, but not all required functions. Today, the presentation and QC is scheduled. I hope the presentation goes smoothly as we rehearsed last night.
 
 # Tuesday
 
