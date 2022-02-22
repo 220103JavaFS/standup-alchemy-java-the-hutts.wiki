@@ -98,5 +98,4 @@
 >
 
 ### Han Gyul Park 
->
-
+>This project was really challenging in many ways. I feel like communication was one of the biggest issue we had. We split workloads by having everyone taking responsibility over different features. As we made some progression on each part, we then realized overlapping parts need to be mentioned and resolved in some way. As of the result, we ended up changing some base structures. This could have been prevented if we had better communication I think. Another problem we had was with calendar api we used. We had hard time tweaking pre-built functions to accept extra data we had to implement. I wish we had more time so I could have gotten my hands on backend as well. My plan was to work on JUnit testing once the profile page was done, but I never got a chance to do so.
