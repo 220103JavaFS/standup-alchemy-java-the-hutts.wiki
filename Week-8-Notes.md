@@ -1,7 +1,7 @@
 # Monday
 
 ### Jaehyun Lewis
->
+>I have worked on project 2 over the weekends. finished up all the backends function ready to go.Today, I'm going to prepare the qc, and presentation.
 
 ### Michael Ludwig 
 >The weekend was not as productive as I would like it to be. We were able to get the event and suggestion functionality working but that was about it. Today our batch will be presenting so I am excited to see what other teams have done with their time. 
