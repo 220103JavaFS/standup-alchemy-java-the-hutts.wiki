@@ -83,7 +83,7 @@
 ### Han Gyul Park 
 >
 
-### P2 Retrospective
+# P2 Retrospective
 
 ### Michael Ludwig
 >P2 was fairly demoralizing. I started working on Events functionality right after we developed our database schema. However, due to basic functionality needs elsewhere in the project, I ended up switching between multiple features such as database implementation, user Authentication and user registration. User authentication did not get implemented at all but I would really have liked more time to work on that along with generating user suggestions. User authentication could have been implemented with some way to store the initial JSESSIONID token in our database after user login, but by the time we figured this out it was too late to actually implement.
