@@ -24,7 +24,7 @@
 >Yesterday I worked with Mathew to complete the stack exercise. It was fairly easy but there were some logical errors at first. After work I tried to review some week 1 notes to prepare for cumulative QC.
 
 ### Jeong Kim 
-> 
+> Yesterday I had our project 2 presentation and paired programming assignment on stack and queue. Ian was my partner and I worked on the stack as a pilot. Today project 3 will be assigned and I will be studying for the QC.
 
 ### Jeremiah Weaver 
 >
