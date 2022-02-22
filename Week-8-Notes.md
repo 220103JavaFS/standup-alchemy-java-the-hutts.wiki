@@ -30,7 +30,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, Qc got postponed to Thursday. Instead, we did another paired programming exercise. With Joel, we were able to finish both Stack and Queue. Today, we will talk about project 3 then decide how to divide work. I plan to study for QC and cumulative assessment.
 
 # Wednesday
 
