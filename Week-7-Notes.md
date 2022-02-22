@@ -41,7 +41,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, I worked on the register component and tried to figure out how to use an array using form control for the user preferences. I also added all the validators for register and login. Today, I am going to focus on finding how to iterate through the array within the form control.
 
 ### Jeremiah Weaver 
 >
@@ -58,7 +58,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, I continued working on the register and login, but was not able to find a way to get the array of user preferences to work in form control. So I asked the team if we should move on without the user preferences selection in the registration, but the team has decided to take out the form control, so that we have the user preferences selection array to work. 
 
 ### Jeremiah Weaver 
 >
@@ -75,7 +75,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, I had to some researches on how to implement the Fullcalendar API to work with our database. There seems to be not a lot of resources to reference. We might have to build our own calendar instead or try other Calendar APIs. Today, I am going to focus on the calendar view.
 
 ### Jeremiah Weaver 
 >
