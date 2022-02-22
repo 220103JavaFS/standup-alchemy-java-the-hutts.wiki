@@ -1,7 +1,7 @@
 # Monday
 
 ### Jaehyun Lewis
->
+>Over the weekends, I have created all the models, DAO, services on our backends of the project. Today I'm going to finish up the controller.
 
 ### Michael Ludwig 
 > 
@@ -18,7 +18,7 @@
 # Tuesday
 
 ### Jaehyun Lewis
-> 
+> Yesterday I have finished up the controller, Today, I'm going to test backends out and debug it if application breaks.
 
 ### Michael Ludwig 
 >
@@ -35,7 +35,7 @@
 # Wednesday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, I talked to our group about backends and we had to change some structure for our model, so we went it threw one time. Also figured out that some functionality needs to be debugged. Today I will go to debug the code that is not working, and hopefully, I can help some frontends after that.
 
 ### Michael Ludwig 
 >
@@ -52,7 +52,7 @@
 # Thursday
 
 ### Jaehyun Lewis
->
+>Yesterday, I have finished the backends functionality. Today, I will try to help with the frontends code that needs to be finished on.
 
 ### Michael Ludwig 
 >
@@ -69,7 +69,7 @@
 # FRIDAY
 
 ### Jaehyun Lewis
->
+>Yesterday, I have done all the redirection, routing for the frontends, and researching for the full calendar function. Today, I will keep work on the full calendar, and help something else if needed.
 
 ### Michael Ludwig 
 >
