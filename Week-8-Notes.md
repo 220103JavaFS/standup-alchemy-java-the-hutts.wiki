@@ -18,7 +18,7 @@
 # Tuesday
 
 ### Jaehyun Lewis
-> 
+> Yesterday, we presented project 2 and had to do pair programming. I was paired up with Ivo, we figured out all the exercises we have to do, and I submitted the portfolio. Today, we are going to decide what project 3 will look like. I'm looking forward to it.
 
 ### Michael Ludwig 
 >Yesterday I worked with Mathew to complete the stack exercise. It was fairly easy but there were some logical errors at first. After work I tried to review some week 1 notes to prepare for cumulative QC.
