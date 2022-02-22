@@ -13,7 +13,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Over the weekends, I ran some tests for profile page using localstorage. My goal was to retrieve the logged in user's information so that can be displayed on input text field. I had to do a lot of researching for this because I was keep getting undefined data. Today, I will probably continue working on it again.
 
 # Tuesday
 
@@ -30,7 +30,7 @@
 >
 
 ### Han Gyul Park 
-> 
+> Yesterday, I got the checkboxes to work as I planned in profile; however, I still had to figure out how to retrieve logged in user's information so the chekcboxes are displayed checked when user visits the profile page. Today, I plan to implement some validators and make update function.
 
 # Wednesday
 
@@ -47,7 +47,7 @@
 >
 
 ### Han Gyul Park 
->
+>Yesterday, I implemented validators for the profile page. I tested all the validators and they all worked fine. Also, I worked with Jeong over the night since register and profile pages shared a lot of user data. Today, the team decided to make some changes for userpreference to have the datatype as String instead of Enum. So I will make some changes to profile pages to refactor userpreferences.
 
 # Thursday
 
@@ -64,7 +64,7 @@
 >
 
 ### Han Gyul Park 
->
+>Yesterday, we had major changes to register and profile because userpreference did not work as we planned. To implement new userpreference, we had to refactor register and profile pages entirely. Profile and register page lost validators, but, for now, I'm going to have to focus more on getting profile page refactored to working status, I will spend tonight to fix that.
 
 # FRIDAY
 
@@ -81,4 +81,4 @@
 >
 
 ### Han Gyul Park 
->
+>Yesterday, instead of working on the profile page, I helped researching on how to implement functions to the calendar page. I got little exhausted working on the profile page, I had to refresh myself. Today, I will probably get back to profile page to fix html and submit functions. For this weekends, the whole team will get together and work on project to get backend and frontend connected and test if the application runs as we planned. Then, I will have to refactor profile page again to get user data from backedn instead of local storage.
