@@ -41,7 +41,7 @@
 >
 
 ### Jeong Kim 
->
+>Yesterday, our scrum team talked about how the featured product, and sale product should be displayed. We have come up with an idea that since the featured item is a Boolean type, administrator should have access to the list of the items and have the dropped down boxes or buttons to set them as featured items which should be displayed on the user's main page. Building product model is still in progress, so we will be waiting until displaying product team comes up with the basic structure for the product.
 
 ### Jeremiah Weaver 
 >
